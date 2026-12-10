@@ -1,0 +1,20 @@
+{
+  "name": "sprite-merge",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Merge SVG icon files into one symbol sprite and print a stable index.",
+  "author": "Yuki Nakamura",
+  "license": "MIT",
+  "bin": {
+    "sprite": "./src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "sprite": "node --experimental-strip-types src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
